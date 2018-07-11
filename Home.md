@@ -1,0 +1,1 @@
+PwS (Painting with Sound) is a Pure Data patch which corresponds with Xbox 360 Kinect Sensor to implement Multi-Touch technology a canvas to trigger a sound when a brush touches the canvas.
